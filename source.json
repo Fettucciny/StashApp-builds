@@ -1,0 +1,46 @@
+{
+  "name": "StashApp builds",
+  "identifier": "io.github.fettucciny.stashapp-builds",
+  "subtitle": "Personal StashApp builds",
+  "description": "A client for a self-hosted Stash media server: browse and play your library on iPhone and iPad.",
+  "iconURL": "https://raw.githubusercontent.com/Fettucciny/StashApp-builds/main/icon.png",
+  "website": "https://github.com/Fettucciny/StashApp-builds",
+  "tintColor": "#7C5CFF",
+  "apps": [
+    {
+      "name": "Stash",
+      "bundleIdentifier": "com.fettucciny.stashapp",
+      "developerName": "Fettucciny",
+      "subtitle": "Stash client",
+      "localizedDescription": "A client for a self-hosted Stash media server: browse and play your library on iPhone and iPad.",
+      "iconURL": "https://raw.githubusercontent.com/Fettucciny/StashApp-builds/main/icon.png",
+      "tintColor": "#7C5CFF",
+      "category": "entertainment",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "1.0.27",
+          "buildVersion": "27",
+          "date": "2026-12-10T23:52:13+00:00",
+          "localizedDescription": "Cover wall: up behind the Face ID prompt, name and dimming stay until it fades",
+          "downloadURL": "https://raw.githubusercontent.com/Fettucciny/StashApp-builds/main/StashApp-1.0.27.ipa",
+          "size": 2607926,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "version": "1.0.27",
+      "versionDate": "2026-12-10T23:52:13+00:00",
+      "versionDescription": "Cover wall: up behind the Face ID prompt, name and dimming stay until it fades",
+      "downloadURL": "https://raw.githubusercontent.com/Fettucciny/StashApp-builds/main/StashApp-1.0.27.ipa",
+      "size": 2607926,
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSFaceIDUsageDescription": "Unlocks the app.",
+          "NSLocalNetworkUsageDescription": "Connects to your Stash server on your home network."
+        }
+      }
+    }
+  ],
+  "news": []
+}
